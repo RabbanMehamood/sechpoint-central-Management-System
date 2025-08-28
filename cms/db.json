@@ -1,0 +1,106 @@
+{
+  "nodes": {
+    "node-1": {
+      "nodeId": "node-1",
+      "ip": "localhost",
+      "port": "4001",
+      "connected": true,
+      "lastSeen": "2025-08-28T06:26:07.086Z",
+      "lastUploadStatus": "success"
+    },
+    "node-2": {
+      "nodeId": "node-2",
+      "ip": "localhost",
+      "port": "4002",
+      "connected": true,
+      "lastSeen": "2025-08-28T06:27:16.513Z",
+      "lastUploadStatus": "success"
+    }
+  },
+  "uploads": [
+    {
+      "uploadId": "9fafab26-779e-426d-ad2d-03bbb8ed1cb5",
+      "filename": "githubdp.jpg",
+      "startedAt": "2025-08-28T06:39:36.338Z",
+      "finishedAt": "2025-08-28T06:39:36.533Z",
+      "results": [
+        {
+          "nodeId": "node-1",
+          "status": "success",
+          "detail": {
+            "ok": true,
+            "nodeId": "node-1",
+            "savedAs": "21e6790ee5b4c6a2f8684136024ae4b2__githubdp.jpg"
+          },
+          "at": "2025-08-28T06:39:36.478Z"
+        },
+        {
+          "nodeId": "node-2",
+          "status": "success",
+          "detail": {
+            "ok": true,
+            "nodeId": "node-2",
+            "savedAs": "ab5d0b24f1b3792874c5a5c485220e29__githubdp.jpg"
+          },
+          "at": "2025-08-28T06:39:36.533Z"
+        }
+      ]
+    },
+    {
+      "uploadId": "0987070c-58c2-4f46-bcac-0dab01751f35",
+      "filename": "lonewolf.jpeg",
+      "startedAt": "2025-08-28T06:42:27.323Z",
+      "finishedAt": "2025-08-28T06:42:27.346Z",
+      "results": [
+        {
+          "nodeId": "node-1",
+          "status": "success",
+          "detail": {
+            "ok": true,
+            "nodeId": "node-1",
+            "savedAs": "b1d11823ad1d57ff9c2e6da349b754f3__lonewolf.jpeg"
+          },
+          "at": "2025-08-28T06:42:27.333Z"
+        },
+        {
+          "nodeId": "node-2",
+          "status": "success",
+          "detail": {
+            "ok": true,
+            "nodeId": "node-2",
+            "savedAs": "46e9d256ef778fde993f5e6518b47f6f__lonewolf.jpeg"
+          },
+          "at": "2025-08-28T06:42:27.346Z"
+        }
+      ]
+    },
+    {
+      "uploadId": "ae1a4c29-956f-4b07-bdb5-291cac44a31f",
+      "filename": "lonewolf.jpeg",
+      "startedAt": "2025-08-28T06:58:57.382Z",
+      "finishedAt": "2025-08-28T06:58:57.411Z",
+      "results": [
+        {
+          "nodeId": "node-1",
+          "status": "success",
+          "detail": {
+            "ok": true,
+            "nodeId": "node-1",
+            "savedAs": "a5c66cf5cc016d72241ac274373f0706__lonewolf.jpeg"
+          },
+          "at": "2025-08-28T06:58:57.398Z"
+        },
+        {
+          "nodeId": "node-2",
+          "status": "success",
+          "detail": {
+            "ok": true,
+            "nodeId": "node-2",
+            "savedAs": "4c01ad49b7f22ce2aae523d6e2c17860__lonewolf.jpeg"
+          },
+          "at": "2025-08-28T06:58:57.411Z"
+        }
+      ]
+    }
+  ]
+}
